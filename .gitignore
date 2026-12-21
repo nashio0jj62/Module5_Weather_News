@@ -1,0 +1,20 @@
+# Python and local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Submission archives and personal recording notes
+/draft/
+/dist/
+*.zip
+/DEMO_RU.md
