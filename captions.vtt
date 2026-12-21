@@ -1,0 +1,128 @@
+WEBVTT
+
+00:00.349 --> 00:02.169
+This is Weather and News Briefing,
+
+00:02.184 --> 00:05.239
+a Streamlit chat for the
+fifth module of Tech Orda.
+
+00:05.856 --> 00:08.646
+The chat uses Python
+and two local servers.
+
+00:08.661 --> 00:11.926
+They communicate over
+standard input and output,
+
+00:11.941 --> 00:13.220
+without API keys.
+
+00:13.915 --> 00:15.890
+Let’s ask for the weather in Astana,
+
+00:15.905 --> 00:19.018
+and the latest news about
+space, in a single message.
+
+00:19.863 --> 00:24.378
+The rule-based orchestrator calls two
+separate MCP servers in parallel.
+
+00:24.393 --> 00:26.012
+Both calls succeeded.
+
+00:26.501 --> 00:29.286
+Open-Meteo reports overcast skies,
+
+00:29.301 --> 00:33.098
+with a temperature of minus
+17.1 degrees Celsius.
+
+00:33.609 --> 00:37.339
+Google News provides the headlines,
+sources, dates, and links.
+
+00:37.354 --> 00:39.544
+The first story has only a headline.
+
+00:40.115 --> 00:42.045
+The second includes an excerpt.
+
+00:42.060 --> 00:44.025
+It comes from the publisher’s feed,
+
+00:44.040 --> 00:46.839
+after matching both the
+publisher and the title.
+
+00:47.374 --> 00:48.604
+Will it rain tomorrow?
+
+00:48.619 --> 00:50.942
+Notice that the question
+leaves out the city.
+
+00:51.465 --> 00:54.845
+The chat remembers Astana and
+calls only the weather tool.
+
+00:54.860 --> 00:59.811
+For December 22, it forecasts zero
+millimeters of rain or showers.
+
+01:00.515 --> 01:02.600
+Now let’s switch to clean energy.
+
+01:02.615 --> 01:04.530
+Only the news server runs,
+
+01:04.545 --> 01:07.410
+and the five results are
+sorted by publication time.
+
+01:08.807 --> 01:12.442
+Back to space. The chat
+reuses its five-minute cache.
+
+01:12.457 --> 01:15.383
+The tool panel shows that
+no new request was made.
+
+01:16.335 --> 01:17.985
+What if the city doesn’t exist?
+
+01:18.000 --> 01:19.850
+The weather tool flags the error,
+
+01:19.865 --> 01:22.676
+while Google News still
+returns the top stories.
+
+01:25.715 --> 01:28.300
+Replying with just the
+city restores the weather.
+
+01:28.315 --> 01:30.328
+The news request isn’t repeated.
+
+01:31.795 --> 01:34.950
+For this test, the news connection
+is deliberately blocked.
+
+01:34.965 --> 01:37.069
+The weather server still responds.
+
+01:38.120 --> 01:40.535
+The warning identifies the failed service.
+
+01:40.550 --> 01:43.671
+Retry news lets us request
+just that part again.
+
+01:44.435 --> 01:46.905
+All 51 tests passed on Windows.
+
+01:46.920 --> 01:50.328
+The demonstration used live
+data from both services.

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071122">
+  <title>Weather &amp; News Briefing · Adekhan Demenov</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #060e1a; color: #f5f9ff; font: 16px/1.45 system-ui, sans-serif }
+    main { width: min(94%, 1280px, max(680px, (100svh - 160px) * 16 / 9)); margin: auto; padding: 24px 0 }
+    header, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 18px; flex-wrap: wrap }
+    h1 { font-size: clamp(20px, 2.2vw, 30px); letter-spacing: -.03em; margin: 0 }
+    header span { color: #61e9cd; font-weight: 600; font-size: 15px }
+    video { width: 100%; display: block; aspect-ratio: 16/9; margin: 16px 0; border-radius: 12px; background: #08192b; outline: 1px solid #27394c }
+    footer { font-size: 15px; color: #bacddc }
+    a { color: #61e9cd; text-underline-offset: 4px }
+    a:hover { color: white }
+    @media (max-width: 650px) { main { padding: 14px 0 } footer { font-size: 14px } }
+    @media (orientation: landscape) and (max-height: 520px) {
+      main { padding: 0; width: min(100%, 177.78svh) }
+      header, footer { display: none }
+      video { margin: 0; border-radius: 0 }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Weather &amp; News Briefing</h1>
+      <span>EPAM Tech Orda · Module 5</span>
+    </header>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Weather and News Briefing application demonstration">
+      <source src="Module5_Demo_Adekhan_Demenov.mp4" type="video/mp4">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English">
+      <a href="Module5_Demo_Adekhan_Demenov.mp4">Open the MP4 video</a>
+    </video>
+    <footer>
+      <span>Adekhan Demenov · English audio and captions</span>
+      <a href="https://github.com/nashio0jj62/Module5_Weather_News">Source code on GitHub</a>
+    </footer>
+  </main>
+</body>
+</html>
