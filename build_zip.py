@@ -5,7 +5,7 @@ from urllib.parse import urlsplit
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
-NAME = "Module 5 - Build a Multi-Agent Weather & News Application_PT1_Adekhan_Demenov.zip"
+NAME = "AI Copilots and Agents Theory_PT1_Adekhan_Demenov.zip"
 FILES = (
     "app.py", "agents/__init__.py", "agents/client.py", "agents/router.py",
     "mcp_config/__init__.py", "mcp_config/news_server.py", "mcp_config/weather_server.py",

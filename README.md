@@ -2,6 +2,8 @@
 
 This Streamlit chat answers weather and news questions using two separate **MCP stdio servers**. It uses Open-Meteo and Google News RSS with optional excerpts from matching publisher feeds. The app runs without API keys, an LLM or a hosted MCP service.
 
+[Download the demonstration](<https://raw.githubusercontent.com/nashio0jj62/Module5_Weather_News/f059a10956b10161731351f783f0a02a52db5579/demo/Module5_Demo_Adekhan_Demenov.mp4>) (MP4, 1 min 51 sec, English narration and captions).
+
 ## Start on Windows (CMD)
 
 Install Python 3.10 or later with `python` on PATH. Open Command Prompt in the extracted folder containing `app.py`. The first two setup commands after the version check are needed only once.
@@ -73,4 +75,4 @@ All 51 offline tests passed on Python 3.10.4 with Streamlit 1.65.0 and on Python
 
 ## Build a local submission ZIP
 
-Put one public demo URL in `video_link.txt`. Verify playback in a signed-out browser. Run `.venv\Scripts\python.exe build_zip.py` to create the archive in `dist`. The script checks the URL format and ZIP integrity. It includes the source, MCP modules, tests, requirements, README and video link and excludes the virtual environment and caches. It performs no upload.
+Run `.venv\Scripts\python.exe build_zip.py` to create `AI Copilots and Agents Theory_PT1_Adekhan_Demenov.zip` in `dist`. The script checks the URL format and ZIP integrity. It includes the source, MCP modules, tests, requirements, README and `video_link.txt` with the public MP4 download link. It excludes the video file, virtual environment and caches. It performs no upload.
